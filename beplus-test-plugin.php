@@ -3,7 +3,7 @@
  * Plugin Name: Beplus Test Plugin
  * Plugin URI: https://beplusthemes.com
  * Description: Test plugin for Beplus Manager deploy testing.
- * Version: 1.5.0
+ * Version: 1.5.3
  * Author: Beplus
  */
 
